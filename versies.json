@@ -1,13 +1,16 @@
 {
   "programmas": {
     "roosterroos": {
-      "versie": "0.190.0",
-      "datum": "2026-11-20",
-      "sha256": "a491d8f4395faea5eecec5fe135a24b7cd93c33893d9eaa49169a32789f53f46",
-      "grootte": 40760379,
+      "versie": "0.200.0",
+      "datum": "2026-12-01",
+      "sha256": "f7052edb3f076199851497d048348249352b5b99aa58757acd70a4d0483ee761",
+      "grootte": 40875298,
       "nieuw": [
-        "Nieuwe knop Groepskaart in Leerlingen: per vak de leerlingen op vaardigheidsscore, met eigen groepjes en afdrukken als PDF",
-        "Open sleepdoelen staan in de uitdraai van de Verrijkte dagplanning op een eigen voorblad"
+        "Nieuw startscherm met tegels: de lessen van vandaag en met één klik naar elk onderdeel, ook eigen tegels naar een website, bestand of map",
+        "EDI-lessen: ruimere indeling, vakje 'Instructie uitwerken' en het stappenplan afdrukken",
+        "Notities: ongedaan maken, kopiëren en plakken met opmaak en afbeeldingen, tabellen zoals in Excel",
+        "Knop 'Hier gebruiken' als Rooster Roos nog openstaat op een andere computer",
+        "Belangrijk: download de zip in de map Downloads, alleen dan herkent Rooster Roos hem vanzelf"
       ]
     }
   }
