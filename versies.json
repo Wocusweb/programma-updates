@@ -14,12 +14,12 @@
       ]
     },
     "klasmaps": {
-      "versie": "0.37.0",
-      "sha256": "36176e8280fedb9edbda235db5f7c72e8cf315dc8f74eb50dde9a1cbb75513fa",
-      "grootte": 40887234,
+      "versie": "0.39.0",
+      "sha256": "ffbbb3fa8257fc3e6580378ee46caae72bafe7bbfc45fd059c318042bb4823c6",
+      "grootte": 40888297,
       "datum": "2026-12-07",
       "nieuw": [
-        "KlasMaps werkt zichzelf voortaan bij"
+        "Datum van de laatste wijziging achter de versienaam. Schuifregelaar om lijnen lichter te maken (Control panel)."
       ]
     },
     "boekje": {
