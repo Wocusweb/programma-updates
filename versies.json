@@ -21,6 +21,18 @@
       "nieuw": [
         "KlasMaps werkt zichzelf voortaan bij"
       ]
+    },
+    "boekje": {
+      "versie": "0.44.0",
+      "datum": "2026-12-07",
+      "sha256": "95c6de136ce861122a1b6f675e145d6de9ca5d82bc34b00d0ed930011738595c",
+      "grootte": 47080249,
+      "nieuw": [
+        "Boekje werkt zichzelf voortaan bij",
+        "Nieuwe werkbladen zoals op boekje.wocus.nl: Maak 24, Taalkundig en Redekundig ontleden, Leestekens",
+        "Eén boekje per niveau voor de hele week, met de bladen op het voorblad",
+        "Vensters passen altijd op het scherm; knoppen vallen niet meer weg"
+      ]
     }
   }
 }
