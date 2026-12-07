@@ -1,15 +1,15 @@
 {
   "programmas": {
     "roosterroos": {
-      "versie": "0.200.0",
-      "datum": "2026-12-01",
-      "sha256": "f7052edb3f076199851497d048348249352b5b99aa58757acd70a4d0483ee761",
-      "grootte": 40875298,
+      "versie": "0.201.3",
+      "datum": "2026-12-07",
+      "sha256": "00677d5994b3507665abfbf03ecd1d33b0ff27a76b1ed03dfa42aa772b0ad471",
+      "grootte": 40888977,
       "nieuw": [
-        "Nieuw startscherm met tegels: de lessen van vandaag en met één klik naar elk onderdeel, ook eigen tegels naar een website, bestand of map",
-        "EDI-lessen: ruimere indeling, vakje 'Instructie uitwerken' en het stappenplan afdrukken",
-        "Notities: ongedaan maken, kopiëren en plakken met opmaak en afbeeldingen, tabellen zoals in Excel",
-        "Knop 'Hier gebruiken' als Rooster Roos nog openstaat op een andere computer",
+        "Groepskaart staat nu ook als tegel op het startscherm",
+        "De dagnaam van vandaag boven het weekrooster is licht geel",
+        "In lage blokken blijven thema en les zichtbaar",
+        "Lesnummers kloppen weer als je bij een vak het thema of de les uitzet, en een fout bij het berekenen van lessen is opgelost",
         "Belangrijk: download de zip in de map Downloads, alleen dan herkent Rooster Roos hem vanzelf"
       ]
     }
