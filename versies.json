@@ -12,6 +12,15 @@
         "Lesnummers kloppen weer als je bij een vak het thema of de les uitzet, en een fout bij het berekenen van lessen is opgelost",
         "Belangrijk: download de zip in de map Downloads, alleen dan herkent Rooster Roos hem vanzelf"
       ]
+    },
+    "klasmaps": {
+      "versie": "0.37.0",
+      "sha256": "36176e8280fedb9edbda235db5f7c72e8cf315dc8f74eb50dde9a1cbb75513fa",
+      "grootte": 40887234,
+      "datum": "2026-12-07",
+      "nieuw": [
+        "KlasMaps werkt zichzelf voortaan bij"
+      ]
     }
   }
 }
